@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Adhyatma
 
-## Getting Started
+A full-stack mindfulness and spiritual wellness web application built to help users explore curated content, track personal reflections, and manage their daily practice through a clean, distraction-free interface.
 
-First, run the development server:
+**Live Demo:** [adhyatma.vercel.app](https://adhyatma.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **User Authentication:** Secure sign-up and session management powered by NextAuth.js with `bcrypt` password hashing.
+- **Persistent Storage:** MongoDB and Mongoose data models storing user profiles, saved items, and activity history.
+- **Responsive State Management:** Global client state managed with React Context for smooth, instant UI updates.
+- **Modern Full-Stack Architecture:** Built end-to-end in TypeScript with Next.js and Tailwind CSS for fast performance across desktop and mobile.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** Next.js, TypeScript
+- **Styling:** Tailwind CSS
+- **State Management:** React Context
+- **Database:** MongoDB, Mongoose
+- **Authentication:** NextAuth.js, bcrypt
+- **Deployment:** Vercel
 
-## Learn More
+## Run Locally
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/srijan1636/adhyatma.git](https://github.com/srijan1636/adhyatma.git)
+   cd adhyatma
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Set up environment variables**
+   Create a `.env.local` file in the root folder:
+   ```env
+   MONGODB_URI="your_mongodb_connection_string"
+   NEXTAUTH_SECRET="your_random_secret_string"
+   NEXTAUTH_URL="http://localhost:3000"
+   ```
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
